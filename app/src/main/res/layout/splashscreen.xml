@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF"
+    android:padding="25dp">
+
+    <ImageView
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:src="@drawable/fixorahouse"
+        android:scaleType="fitCenter"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FixIt"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#3426A5"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Home. Our Priority."
+        android:textSize="21sp"
+        android:textStyle="bold"
+        android:textColor="#22226D"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Find and Hire Trusted Service Providers\nfor All Your Daily Needs."
+        android:textSize="15sp"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:layout_marginTop="20dp"/>
+
+    <ImageView
+        android:layout_width="250dp"
+        android:layout_height="210dp"
+        android:src="@drawable/fixorahouse"
+        android:scaleType="fitCenter"
+        android:layout_marginTop="15dp"/>
+
+    <Button
+        android:id="@+id/getStarted"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Get Started"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#4834C4"
+        android:layout_marginTop="20dp"/>
+
+    <TextView
+        android:id="@+id/login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Already have an account? Login"
+        android:textColor="#3426A5"
+        android:textSize="14sp"
+        android:layout_marginTop="15dp"/>
+
+</LinearLayout>
